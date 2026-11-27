@@ -1,16 +1,16 @@
 # WhatsApp Image Preview Test (`wa-preview-test`)
 
-This project tests WhatsApp rich link previews for square images (1:1 ratio, 1920x1920).
+This project tests WhatsApp rich link previews for 1080x1350 images (4:5 portrait ratio).
 
 ## Files
-- `index.html`: Contains Open Graph (`og:*`) tags optimized for WhatsApp preview with square dimensions (`1920x1920`).
-- `image.jpg`: 1920x1920 square campaign image (~467 KB).
+- `index.html`: Contains Open Graph (`og:*`) tags configured for 1080x1350 resolution preview.
+- `image.jpg`: 1080x1350 campaign image (~203 KB).
 
 ## How to Deploy & Test
 
 ### Option 1: Netlify Drop
 1. Open [Netlify Drop](https://app.netlify.com/drop).
-2. Drag and drop the `wa-preview-test` folder.
+2. Drag and drop the `wa-preview-test` folder (available both on your Desktop and in scratch).
 3. Once published, copy your site URL (e.g. `https://your-site.netlify.app`).
 4. Replace `YOUR-SITE` in `index.html` with your actual Netlify subdomain.
 5. Re-upload or push changes.
