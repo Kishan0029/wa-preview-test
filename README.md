@@ -6,15 +6,13 @@ This project tests WhatsApp rich link previews for 1080x1350 images (4:5 portrai
 - `index.html`: Contains Open Graph (`og:*`) tags configured for 1080x1350 resolution preview.
 - `image.jpg`: 1080x1350 campaign image (~203 KB).
 
-## How to Deploy & Test
+## How to Deploy on Vercel
 
-### Option 1: Netlify Drop
-1. Open [Netlify Drop](https://app.netlify.com/drop).
-2. Drag and drop the `wa-preview-test` folder (available both on your Desktop and in scratch).
-3. Once published, copy your site URL (e.g. `https://your-site.netlify.app`).
-4. Replace `YOUR-SITE` in `index.html` with your actual Netlify subdomain.
-5. Re-upload or push changes.
+1. Go to [Vercel](https://vercel.com) and click **"Add New..."** -> **"Project"**.
+2. Select the GitHub repository: `Kishan0029/wa-preview-test`.
+3. Click **Deploy**.
+4. Once deployed, get your Vercel URL (e.g. `https://wa-preview-test.vercel.app`).
+5. Replace `YOUR-SITE` in `index.html` with your project name.
 
-### Option 2: WhatsApp Link Format
-To open a prefilled chat with the link preview on mobile:
-`https://api.whatsapp.com/send?phone=917349732341&text=https%3A%2F%2F<YOUR-SITE>.netlify.app%2F`
+## WhatsApp Link Format
+`https://api.whatsapp.com/send?phone=917349732341&text=https%3A%2F%2F<YOUR-SITE>.vercel.app%2F`
